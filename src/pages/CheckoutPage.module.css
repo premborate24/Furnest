@@ -1,0 +1,380 @@
+.checkoutPage {
+  padding: 2rem 0;
+  min-height: 100vh;
+  background-color: var(--light-gray);
+}
+
+.emptyCart {
+  padding: 4rem 0;
+  text-align: center;
+}
+
+.emptyCart h1 {
+  color: var(--primary-color);
+  margin-bottom: 1rem;
+}
+
+.emptyCart p {
+  color: #666;
+  margin-bottom: 2rem;
+}
+
+.pageHeader {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.pageHeader h1 {
+  font-size: 2.5rem;
+  color: var(--primary-color);
+  margin-bottom: 2rem;
+}
+
+/* Step Indicator */
+.stepIndicator {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.step span {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #ddd;
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.step p {
+  font-size: 0.9rem;
+  color: #666;
+  margin: 0;
+}
+
+.activeStep span {
+  background-color: var(--primary-color);
+}
+
+.activeStep p {
+  color: var(--primary-color);
+  font-weight: 600;
+}
+
+/* Checkout Content */
+.checkoutContent {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+.checkoutForm {
+  background-color: var(--white);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  padding: 2rem;
+}
+
+.formStep h2 {
+  color: var(--primary-color);
+  margin-bottom: 2rem;
+  font-size: 1.8rem;
+}
+
+/* Form Styles */
+.formRow {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.formGroup {
+  margin-bottom: 1.5rem;
+}
+
+.formGroup label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  color: var(--text-color);
+}
+
+.formGroup input,
+.formGroup select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.formGroup input:focus,
+.formGroup select:focus {
+  outline: none;
+  border-color: var(--primary-color);
+}
+
+/* Demo Notice */
+.demoNotice {
+  background-color: var(--secondary-color);
+  border: 1px solid var(--accent-color);
+  border-radius: 6px;
+  padding: 1rem;
+  margin-bottom: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.demoNotice svg {
+  color: var(--primary-color);
+  font-size: 1.2rem;
+}
+
+.demoNotice p {
+  margin: 0;
+  color: var(--primary-color);
+  font-weight: 500;
+}
+
+/* Form Actions */
+.formActions {
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  margin-top: 2rem;
+}
+
+.formActions button {
+  flex: 1;
+  padding: 15px;
+  font-size: 1.1rem;
+}
+
+/* Order Review */
+.orderReview {
+  margin-bottom: 2rem;
+}
+
+.orderReview h3 {
+  color: var(--primary-color);
+  margin-bottom: 1.5rem;
+}
+
+.reviewItem {
+  display: grid;
+  grid-template-columns: 80px 1fr auto;
+  gap: 1rem;
+  align-items: center;
+  padding: 1rem;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  margin-bottom: 1rem;
+}
+
+.reviewItem img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.reviewItemDetails h4 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1rem;
+  color: var(--text-color);
+}
+
+.reviewItemDetails p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.reviewItemPrice {
+  font-weight: 700;
+  color: var(--primary-color);
+  font-size: 1.1rem;
+}
+
+/* Success Step */
+.successStep {
+  text-align: center;
+  padding: 3rem 2rem;
+}
+
+.successIcon {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background-color: #27ae60;
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  margin: 0 auto 2rem;
+}
+
+.successStep h2 {
+  color: var(--primary-color);
+  margin-bottom: 1rem;
+}
+
+.successStep p {
+  color: #666;
+  margin-bottom: 2rem;
+  font-size: 1.1rem;
+}
+
+/* Order Summary Sidebar */
+.orderSummary {
+  background-color: var(--white);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  padding: 2rem;
+  height: fit-content;
+  position: sticky;
+  top: 90px;
+}
+
+.orderSummary h3 {
+  color: var(--primary-color);
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.summaryItems {
+  margin-bottom: 2rem;
+}
+
+.summaryItem {
+  display: grid;
+  grid-template-columns: 50px 1fr auto;
+  gap: 1rem;
+  align-items: center;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.summaryItem:last-child {
+  border-bottom: none;
+}
+
+.summaryItem img {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.summaryItemInfo p {
+  margin: 0 0 0.25rem 0;
+  font-size: 0.9rem;
+  color: var(--text-color);
+}
+
+.summaryItemInfo span {
+  font-size: 0.8rem;
+  color: #666;
+}
+
+.summaryItemPrice {
+  font-weight: 600;
+  color: var(--primary-color);
+}
+
+.summaryTotals {
+  border-top: 1px solid var(--border-color);
+  padding-top: 1rem;
+}
+
+.summaryRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 0;
+}
+
+.summaryRow span:first-child {
+  color: var(--text-color);
+}
+
+.summaryRow span:last-child {
+  font-weight: 600;
+  color: var(--primary-color);
+}
+
+.summaryDivider {
+  height: 1px;
+  background-color: var(--border-color);
+  margin: 1rem 0;
+}
+
+.totalRow {
+  font-size: 1.2rem;
+  font-weight: 700;
+  padding: 1rem 0;
+}
+
+.totalRow span {
+  color: var(--primary-color);
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+  .checkoutContent {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .orderSummary {
+    position: static;
+    order: -1;
+  }
+
+  .stepIndicator {
+    gap: 1rem;
+  }
+
+  .step span {
+    width: 35px;
+    height: 35px;
+    font-size: 0.9rem;
+  }
+
+  .step p {
+    font-size: 0.8rem;
+  }
+
+  .formActions {
+    flex-direction: column;
+  }
+
+  .pageHeader h1 {
+    font-size: 2rem;
+  }
+
+  .checkoutForm {
+    padding: 1.5rem;
+  }
+
+  .orderSummary {
+    padding: 1.5rem;
+  }
+}
